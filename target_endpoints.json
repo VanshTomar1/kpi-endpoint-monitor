@@ -1,0 +1,16 @@
+{
+    "endpoints": [
+        {
+            "name": "Main Public Website",
+            "url": "https://company-domain.com/home"
+        },
+        {
+            "name": "User Authentication API",
+            "url": "https://company-domain.com/api/login"
+        },
+        {
+            "name": "Payment Gateway",
+            "url": "https://company-domain.com/checkout/process"
+        }
+    ]
+}
